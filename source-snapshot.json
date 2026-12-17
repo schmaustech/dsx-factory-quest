@@ -1,0 +1,82 @@
+{
+  "created": "2026-12-16",
+  "architecture_source": "Local uncommitted dsx-docs working tree; not a checkout of the committed branch",
+  "inherited_question_provenance": {
+    "authoritative_source": "uncommitted working tree, explicitly requested by user",
+    "read_date": "2026-12-10",
+    "branch": "andreliu-dsx-os-overview",
+    "head_context_only": "943275a47a1d4ea2dbdd52e676fe88ecd7ef14e7",
+    "files": [
+      {
+        "path": "docs/dsx-os/architecture.mdx",
+        "sha256": "0dd9f9de13246115a4dd486c450b322deb1e51e42aefa51d0d41c41e7b4cbad3"
+      },
+      {
+        "path": "docs/dsx-os/software-architecture.mdx",
+        "sha256": "ef23ad8c4593fcf06e63d8dfdc7ed919de0e583fa6b46bbceec33394848c20d0"
+      },
+      {
+        "path": "docs/dsx-os/software-components.mdx",
+        "sha256": "5ad93c5b5f05cf5ee8a1d2eb85e675b9da54655da824c9c771303629ba6c46bc"
+      },
+      {
+        "path": "docs/dsx-os/building-cloud-services.mdx",
+        "sha256": "da1249f8d7e61dab89954f2c2ca6c2bcabd76f578e556cd1842075d5b2ccc8a7"
+      },
+      {
+        "path": "docs/dsx-os/ai-factory-lifecycle.mdx",
+        "sha256": "b67ce6caf031c0fd595b5ad6f9c52f23643f636b26d070d3d38490385ab22fc3"
+      },
+      {
+        "path": "docs/dsx-os/assets/images/dsx-ai-factory-architecture.svg",
+        "sha256": "2bf9f339d86ec6c5c2c64fc387d8b3cc145145f62dc76637bd64f2ba267ba95c"
+      },
+      {
+        "path": "docs/dsx-os/assets/images/dsx-ai-factory-common-services-cluster.svg",
+        "sha256": "1d3c5fffbb29e63f7560802824a3f785f25fbf59899dd94faaf1a6ac2a2dadd3"
+      },
+      {
+        "path": "docs/dsx-os/assets/images/dsx-ai-factory-data-hall-cluster.svg",
+        "sha256": "d35ffa346518acaccba0f2eef760800700d301cf17f3642a2850834764d9708b"
+      },
+      {
+        "path": "docs/dsx-os/assets/images/dsx-ai-factory-prerequisites.svg",
+        "sha256": "cc4b78039899221eae1d59c20a640105f6de1dfdb9442a8aac9d686021282c77"
+      },
+      {
+        "path": "docs/dsx-os/assets/images/dsx-ai-factory-utility-cluster.svg",
+        "sha256": "4e499627a065d052fba9e4bc5a45c21bddb6ee4150d3b273cea56342c3e2b08f"
+      }
+    ]
+  },
+  "reference_files_at_creation": [
+    {
+      "path": "dsx-power-quest/game.js",
+      "sha256": "e181131a4204bbaa3b593b497524b661504dae785d366785db257c6ffe3bc8e0"
+    },
+    {
+      "path": "dsx-power-quest/model.js",
+      "sha256": "7271803c6c0ecf64e443e977bbf55f0d38216771224a0711503de253dc369cc8"
+    },
+    {
+      "path": "dsx-cooling-quest/game.js",
+      "sha256": "d92b5bff749e440d3b7bb4d002f790aa4f7fbb1e59eb0f7ae1b00cb9e3420201"
+    },
+    {
+      "path": "dsx-cooling-quest/README.md",
+      "sha256": "368f5d56e7b71b25555d477824b784846ebc0166415bd85a90371dbcdc8bbb35"
+    },
+    {
+      "path": "dsx-factory-builder/dist/content.js",
+      "sha256": "5f32e3bda2b0b5cc36cb822370fa9cef039089c63157223ee206aeea14c9234a"
+    },
+    {
+      "path": "dsx-factory-builder/dist/engine.js",
+      "sha256": "75be51f1019309d3a5a1c2623469dcba1f3030b7c75b0911efc6821f3256222b"
+    },
+    {
+      "path": "dsx-docs/docs/dsx-os/architecture.mdx",
+      "sha256": "0dd9f9de13246115a4dd486c450b322deb1e51e42aefa51d0d41c41e7b4cbad3"
+    }
+  ]
+}
